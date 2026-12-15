@@ -315,7 +315,7 @@ resource "terraform_data" "configure_vm" {
   depends_on = [
     terraform_data.write_ssh_key,
     time_sleep.wait_15_seconds
-]
+  ]
 
   triggers_replace = [
     azurerm_linux_virtual_machine.this.id,

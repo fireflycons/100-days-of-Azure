@@ -109,7 +109,7 @@ resource "azurerm_network_security_rule" "allow_http" {
   source_port_range           = "*"
   destination_port_range      = "80"
   source_address_prefix       = "*"
-  destination_address_prefix = "*"
+  destination_address_prefix  = "*"
   resource_group_name         = data.azurerm_resource_group.this.name
   network_security_group_name = data.azurerm_network_security_group.vm.name
 }

@@ -103,7 +103,7 @@ resource "azurerm_network_security_group" "this" {
     priority                   = 1000
     direction                  = "Inbound"
     access                     = "Allow"
-    protocol                  = "Tcp"
+    protocol                   = "Tcp"
     source_port_range          = "*"
     destination_port_range     = "22"
     source_address_prefix      = "*"

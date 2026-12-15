@@ -34,11 +34,11 @@ variable "resource_group_name" {
 }
 
 locals {
-  vm_name         = "${var.infrastructure_prefix}-vm"
-  data_disk_name  = "${var.infrastructure_prefix}-disk"
-  data_disk_size  = 64
-  mount_point     = "/mnt/${var.infrastructure_prefix}-disk"
-  disk_device     = "/dev/disk/azure/scsi1/lun0"
+  vm_name        = "${var.infrastructure_prefix}-vm"
+  data_disk_name = "${var.infrastructure_prefix}-disk"
+  data_disk_size = 64
+  mount_point    = "/mnt/${var.infrastructure_prefix}-disk"
+  disk_device    = "/dev/disk/azure/scsi1/lun0"
 }
 
 data "azurerm_resource_group" "this" {

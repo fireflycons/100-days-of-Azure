@@ -38,8 +38,8 @@ variable "azure_region" {
 }
 
 locals {
-  cluster_name = "${var.infrastructure_prefix}-aks"
-  cluster_dns  = "${var.infrastructure_prefix}-aks"
+  cluster_name       = "${var.infrastructure_prefix}-aks"
+  cluster_dns        = "${var.infrastructure_prefix}-aks"
   kubernetes_version = "1.36.3"
 }
 
@@ -63,10 +63,10 @@ resource "azurerm_kubernetes_cluster" "aks" {
   dns_prefix          = local.cluster_name
   kubernetes_version  = local.kubernetes_version
 
-  sku_tier                     = "Free"
-  private_cluster_enabled      = true
+  sku_tier                          = "Free"
+  private_cluster_enabled           = true
   role_based_access_control_enabled = true
-  local_account_disabled      = false
+  local_account_disabled            = false
 
   identity {
     type = "SystemAssigned"
@@ -77,16 +77,16 @@ resource "azurerm_kubernetes_cluster" "aks" {
   }
 
   default_node_pool {
-    name                = "agentpool"
-    vm_size             = "Standard_D2s_v3"
-    node_count          = 1
+    name                 = "agentpool"
+    vm_size              = "Standard_D2s_v3"
+    node_count           = 1
     auto_scaling_enabled = true
-    min_count           = 1
-    max_count           = 2
-    os_disk_size_gb     = 30
-    os_sku              = "Ubuntu"
-    type                = "VirtualMachineScaleSets"
-    zones               = ["1", "2", "3"]
+    min_count            = 1
+    max_count            = 2
+    os_disk_size_gb      = 30
+    os_sku               = "Ubuntu"
+    type                 = "VirtualMachineScaleSets"
+    zones                = ["1", "2", "3"]
   }
 
   tags = {
