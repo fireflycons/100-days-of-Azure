@@ -44,7 +44,7 @@ variable "public_container_suffix" {
 }
 
 locals {
-  storage_account_name = "${var.infrastructure_prefix}${var.storage_account_suffix}"
+  storage_account_name  = "${var.infrastructure_prefix}${var.storage_account_suffix}"
   public_container_name = "${var.infrastructure_prefix}-container-${var.public_container_suffix}"
 }
 

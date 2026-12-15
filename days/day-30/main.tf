@@ -77,7 +77,7 @@ resource "azurerm_mssql_database" "this" {
   collation            = "SQL_Latin1_General_CP1_CI_AS"
   sku_name             = "Basic"
   max_size_gb          = 2
-  storage_account_type  = "Local"
+  storage_account_type = "Local"
 }
 
 output "server_name" {

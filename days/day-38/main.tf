@@ -49,9 +49,9 @@ variable "storage_account_suffix" {
 }
 
 locals {
-  vm_name       = "${var.infrastructure_prefix}-vm"
-  admin_user    = "azureuser"
-  storage_name  = "${var.infrastructure_prefix}stor${var.storage_account_suffix}"
+  vm_name        = "${var.infrastructure_prefix}-vm"
+  admin_user     = "azureuser"
+  storage_name   = "${var.infrastructure_prefix}stor${var.storage_account_suffix}"
   container_name = "${var.infrastructure_prefix}-container${var.storage_account_suffix}"
 }
 

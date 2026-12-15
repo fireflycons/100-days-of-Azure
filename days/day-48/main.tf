@@ -261,7 +261,7 @@ resource "azurerm_linux_virtual_machine" "this" {
   name                            = local.vm_name
   location                        = var.azure_region
   resource_group_name             = data.azurerm_resource_group.this.name
-  size                            = "Standard_B1s"
+  size                            = "Standard_B2ts_v2"
   admin_username                  = local.admin_username
   disable_password_authentication = true
   network_interface_ids           = [azurerm_network_interface.vm.id]
@@ -315,7 +315,7 @@ resource "terraform_data" "configure_vm" {
   depends_on = [
     terraform_data.write_ssh_key,
     time_sleep.wait_15_seconds
-]
+  ]
 
   triggers_replace = [
     azurerm_linux_virtual_machine.this.id,

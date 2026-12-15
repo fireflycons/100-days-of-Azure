@@ -52,10 +52,10 @@ data "azurerm_public_ip" "vm" {
 }
 
 resource "azurerm_eventhub_namespace" "this" {
-  name                = "${var.infrastructure_prefix}-namespace"
-  location            = var.azure_region
-  resource_group_name = data.azurerm_resource_group.this.name
-  sku                     = "Standard"
+  name                     = "${var.infrastructure_prefix}-namespace"
+  location                 = var.azure_region
+  resource_group_name      = data.azurerm_resource_group.this.name
+  sku                      = "Standard"
   auto_inflate_enabled     = true
   maximum_throughput_units = 10
 }

@@ -41,7 +41,7 @@ variable "azure_region" {
 
 locals {
   vm_name           = "${var.infrastructure_prefix}-vm"
-  vm_size           = "Standard_B1s"
+  vm_size           = "Standard_B2ts_v2"
   admin_username    = "azureuser"
   image_publisher   = "Canonical"
   image_offer       = "0001-com-ubuntu-server-jammy"
@@ -79,7 +79,7 @@ resource "azurerm_network_security_group" "this" {
     priority                   = 1000
     direction                  = "Inbound"
     access                     = "Allow"
-    protocol                  = "Tcp"
+    protocol                   = "Tcp"
     source_port_range          = "*"
     destination_port_range     = "80"
     source_address_prefix      = "*"

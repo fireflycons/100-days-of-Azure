@@ -49,7 +49,7 @@ data "azurerm_resource_group" "this" {
 
 locals {
   admin_username     = "azureadmin"
-  vm_size            = "Standard_B1s"
+  vm_size            = "Standard_B2ts_v2"
   vnet_address_space = ["10.0.0.0/16"]
   subnet_address     = "10.0.0.0/24"
   ssh_source_address = "10.0.0.0/16"

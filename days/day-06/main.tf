@@ -38,10 +38,10 @@ variable "azure_region" {
 }
 
 locals {
-  vnet_name        = "${var.infrastructure_prefix}-vnet"
-  subnet_name      = "${var.infrastructure_prefix}-subnet"
-  address_space    = ["10.0.0.0/16"]
-  subnet_range     = ["10.0.1.0/24"]
+  vnet_name     = "${var.infrastructure_prefix}-vnet"
+  subnet_name   = "${var.infrastructure_prefix}-subnet"
+  address_space = ["10.0.0.0/16"]
+  subnet_range  = ["10.0.1.0/24"]
 }
 
 data "azurerm_resource_group" "this" {
