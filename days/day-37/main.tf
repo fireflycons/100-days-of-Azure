@@ -50,7 +50,7 @@ locals {
   admin_username         = "${var.infrastructure_prefix}_admin"
   mysql_database         = "${var.infrastructure_prefix}_db"
   mysql_user             = "${var.infrastructure_prefix}_user"
-  vm_size                = "Standard_B1s"
+  vm_size                = "Standard_B2ts_v2"
   image_publisher        = "jetware-srl"
   image_offer            = "percona_mysql"
   image_sku              = "percona_mysql57-ubuntu-1604"

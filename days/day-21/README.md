@@ -4,7 +4,7 @@ The Nautilus DevOps Team has received a new request from the Development Team to
 
 # Task Details
 
-1. Create an Azure VM named `nautilus-vm` using any available Ubuntu image, with the VM size `Standard_B1s`.
+1. Create an Azure VM named `nautilus-vm` using any available Ubuntu image, with the VM size `Standard_B2ts_v2`.
 1. Generate an SSH public key on the azure-client host and associate it with the VM for SSH access.
 1. Associate a Static Public IP address named `nautilus-pip` with this VM.
 1. Ensure the VM is accessible via SSH using the generated public key.

@@ -50,7 +50,7 @@ variable "azure_region" {
 }
 
 locals {
-  vm_size            = "Standard_B1s"
+  vm_size            = "Standard_B2ts_v2"
   vm_image_publisher = "Canonical"
   vm_image_offer     = "ubuntu-24_04-lts"
   vm_image_sku       = "server-gen1"

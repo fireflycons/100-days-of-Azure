@@ -45,7 +45,7 @@ variable "azure_region" {
 }
 locals {
   vm_name           = "${var.infrastructure_prefix}-vm"
-  vm_size           = "Standard_B1s"
+  vm_size           = "Standard_B2ts_v2"
   admin_username    = "azureuser"
   image_publisher   = "Canonical"
   image_offer       = "0001-com-ubuntu-server-jammy"

@@ -163,7 +163,7 @@ resource "azurerm_linux_virtual_machine" "this" {
   name                = "${var.infrastructure_prefix}-vm"
   location            = var.azure_region
   resource_group_name = data.azurerm_resource_group.this.name
-  size                = "Standard_B1s"
+  size                = "Standard_B2ts_v2"
 
   admin_username                  = local.vm_admin_username
   disable_password_authentication = true

@@ -6,7 +6,7 @@ The Nautilus Development Team needs to set up a new Azure Virtual Machine (VM) a
 **Create a Network Security Group (NSG):** Create an NSG named `nautilus-nsg` and add an inbound security rule `Allow-HTTP` to allow `TCP` traffic on port `80`.
 
 **Create a Virtual Machine:** Create a VM named `nautilus-vm` using any available Ubuntu image. Configure the instance with the following settings:
-   - Size: Choose a lightweight VM size (e.g., `Standard_B1s`)
+   - Size: Choose a lightweight VM size (e.g., `Standard_B2ts_v2`)
    - Authentication: Use `SSH public key` authentication (Please select `use existing public key` option, create public-key locally and paste contents of `~/.ssh/id_rsa.pub`)
    - OS Disk: Use a `Standard HDD`
    - Networking: Under the Advanced section, attach an existing NSG (e.g., `nautilus-nsg`)

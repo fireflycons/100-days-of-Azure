@@ -161,7 +161,7 @@ resource "azurerm_linux_virtual_machine" "vm" {
   name                            = "${var.infrastructure_prefix}-vm${count.index + 1}"
   location                        = var.azure_region
   resource_group_name             = data.azurerm_resource_group.this.name
-  size                            = "Standard_B1s"
+  size                            = "Standard_B2ts_v2"
   admin_username                  = local.admin_username
   disable_password_authentication = true
   network_interface_ids           = [azurerm_network_interface.vm[count.index].id]
